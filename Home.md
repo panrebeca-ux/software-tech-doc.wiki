@@ -1,8 +1,8 @@
-# heading 1
+# Welcome
 
-Here is my technical content. 
+Welcome to the software-tech-doc wiki!
 
-## heading 2
+## Table
 
 Here is a sample table I've created to test.
 
@@ -10,6 +10,8 @@ Here is a sample table I've created to test.
 --- | --- | ---
 | col 1 text | col2 text | col3 text | 
 
-### heading 3
 
-Welcome to the software-tech-doc wiki!
+
+### Contact info
+
+Talk to me through [panrebeca@gmail.com](mailto:panrebeca@gmail.com)
